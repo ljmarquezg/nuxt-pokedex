@@ -1,0 +1,1 @@
+export type AlertType =  'default'| 'success' | 'error' | 'warning' | 'info';
